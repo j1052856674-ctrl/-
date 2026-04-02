@@ -1,0 +1,65 @@
+{
+  "models": [
+    {
+      "name": "cascade-local",
+      "model_type": "local",
+      "provider": "cascade",
+      "model_id": "cascade-prd-agent",
+      "api_base": "http://127.0.0.1:11435",
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "enabled": true,
+      "description": "本地 Cascade AI 助手（当前会话）"
+    },
+    {
+      "name": "ollama-llama3",
+      "model_type": "local",
+      "provider": "ollama",
+      "model_id": "llama3.1:latest",
+      "api_base": "http://localhost:11434",
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "enabled": false,
+      "description": "Llama 3.1 本地模型"
+    },
+    {
+      "name": "minimax",
+      "model_type": "cloud",
+      "provider": "minimax",
+      "model_id": "MiniMax-M2.5",
+      "api_key": "",
+      "api_base": "https://api.minimax.chat/v1",
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "enabled": false,
+      "description": "MiniMax M2.5"
+    },
+    {
+      "name": "claude-sonnet",
+      "model_type": "cloud",
+      "provider": "anthropic",
+      "model_id": "claude-3-sonnet-20240229",
+      "api_key": "",
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "enabled": false,
+      "description": "Claude 3 Sonnet"
+    },
+    {
+      "name": "gpt-4",
+      "model_type": "cloud",
+      "provider": "openai",
+      "model_id": "gpt-4",
+      "api_key": "",
+      "temperature": 0.7,
+      "max_tokens": 4096,
+      "enabled": false,
+      "description": "GPT-4"
+    }
+  ],
+  "default_model": "cascade-local",
+  "skill": {
+    "storage_path": "./snapshots",
+    "auto_save": true
+  }
+}
